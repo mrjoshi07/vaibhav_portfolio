@@ -69,7 +69,7 @@ Graduated: 2025
 ## 🌐 Connect With Me
 
 - **GitHub:** https://github.com/mrjoshi07
-- **Portfolio:** 
+- **Portfolio:** https://vaibhavportfoli.vercel.app/
 - **LinkedIn:** https://www.linkedin.com/in/vaibhav-joshi-b81533309/
 - **Email:** vaibhavj4116@gmail.com
 
